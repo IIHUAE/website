@@ -1,0 +1,60 @@
+/* Shared colours and accessible controls use the existing IIH palette. */
+body { background:var(--white); color:var(--black); font-size:1rem }
+.site-header,.site-footer {background:var(--black);color:var(--white)}
+.site-header .brand,.site-footer .brand {color:var(--white)}
+.site-footer p {color:var(--muted)}
+.site-header {border-bottom-color:var(--gold)}
+.site-footer .footer-bottom {border-color:var(--line)}
+.site-footer .footer-top {align-items:start}
+.site-footer .footer-contact a,.site-footer .footer-nav a {font-size:.875rem}
+main {
+  --muted:#333;
+  --line:#ddd;
+  --surface:var(--white);
+  --surface-alt:var(--white);
+  background:var(--white);
+  color:var(--black);
+}
+main :focus-visible {outline:2px solid var(--panel);outline-offset:4px}
+main .section {padding-block:clamp(2.75rem,5.9vw,5.75rem)}
+main :is(.light-section,.page-hero,.process-section,.network-band,.closing,.opportunity-cta,.sector-overview,.platform-section,.selected-section,.strategy-invitation) {
+  background:var(--white);color:var(--black)
+}
+main p, main .light-section p,main .network-band p,main .closing p,main .opportunity-cta p {color:var(--muted)}
+main :is(.eyebrow,.gold,.status-badge,.statement,.page-subnav,.text-link,.destination h3,.ecosystem-routes strong,.facts dt,.article-meta,.expand-mark,.project-index,.activity-panel h3,.activities-reading dt,.fund-pillars dt,.platform-link strong),
+main :is(.light-section,.network-band,.closing,.page-hero>.wrap)>.eyebrow,
+main .light-section :is(.gold,.eyebrow,.status-badge,.text-link,.large-copy),main .network-band :is(.eyebrow,.text-link),main .closing .eyebrow {color:var(--black)}
+main .eyebrow {font-family:var(--font);font-size:.78rem;font-weight:600;line-height:1.4;letter-spacing:.025em;text-transform:none;margin-bottom:1.25rem}
+main .section-top p,main .body-copy p,main .business-reading p,main .intro p,main .principle p,main .category p,main .category dd {font-size:1rem;line-height:1.72}
+main h1, main h2 {font-family:var(--display);font-style:normal;color:var(--black)}
+.page-about main .page-hero h1,.page-about main .page-hero .intro {text-shadow:none}
+main a.text-link,.cover-links a {color:var(--black);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px;text-decoration-thickness:2px;border:0;line-height:1.5;font-size:.9rem}
+main a.text-link:hover,main a.text-link:focus-visible,.cover-links a:hover,.cover-links a:focus-visible {color:var(--black);text-decoration-color:currentColor}
+main :is(.text-link,.button,.activity-tabs button) > span[aria-hidden="true"] {display:none}
+main .button {box-shadow:none;border:1px solid var(--black);border-radius:0;color:var(--black);background:var(--white);font-weight:600;font-size:.875rem;padding:.7rem 1.35rem}
+main .button-primary,main .closing .button-primary,main .opportunity-cta .button {background:var(--black);border-color:var(--black);color:var(--white)}
+main .button:hover,main .closing .button:hover,main .opportunity-cta .button:hover {background:var(--gold);border-color:var(--gold);color:var(--black)}
+main .page-hero {padding:clamp(2.75rem,5vw,5rem) 0 0}
+main .page-hero>.wrap {grid-template-columns:minmax(0,1fr) minmax(245px,.65fr);gap:0 clamp(2rem,5vw,6rem);align-items:start;border-bottom:1px solid var(--gold)}
+main .page-hero>.wrap>.eyebrow {grid-column:1/-1;margin:0 0 1rem;padding:0;color:var(--muted);font-size:.875rem;letter-spacing:0}
+main .page-hero h1 {grid-column:1;max-width:23ch;font-size:clamp(2.85rem,4.9vw,5.4rem);line-height:1.02;letter-spacing:-.045em;text-wrap:balance}
+main .page-hero .intro {grid-column:2;margin:0;max-width:58ch;align-self:end}
+main .page-hero .intro p:last-child {margin-bottom:0}
+main .page-hero .page-subnav {grid-column:1/-1;gap:.25rem 1.25rem;padding:0;margin:1.7rem 0 0;color:var(--black)}
+main .page-subnav a {color:inherit;font-size:.875rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line)}
+main .page-subnav a:hover {color:var(--black);text-decoration-color:var(--gold)}
+main .page-hero .wrap:after {height:2.25rem}
+main .review-note {background:var(--white);color:var(--black);border-left-color:var(--gold)}
+main .review-note strong,main .review-table th {color:var(--black)}
+main .closing {padding:clamp(2.75rem,5vw,5rem) 0;border-top:1px solid var(--gold)}
+main .closing .button-outline {background:transparent;color:var(--black);border:1px solid var(--black)}
+main .city-photo img {background:var(--white)}
+main .city-photo figcaption a:hover {color:var(--black)}
+main .activities-reading dd {color:var(--muted)}
+main .business-disclosure summary,main .business-themes li,main .spv-capital-label,main .spv-structure-branches strong {color:var(--black)}
+main .manager-band>span,main .topic-disclosure summary>span,main .ceo-letter p:last-child {color:var(--black)}
+main .page-subnav a:focus-visible,main summary:focus-visible {outline-color:var(--black)}
+main .small,main .source-caption {font-size:.8125rem}
+main .contact-block a {font-family:var(--display);font-weight:400;color:var(--black);border-color:var(--gold)}
+main .platform-link {border-color:var(--line);color:var(--black)}
+main .empty-state {color:var(--black)}

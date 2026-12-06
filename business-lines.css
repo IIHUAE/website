@@ -1,0 +1,66 @@
+/* Business lines are editorial chapters, using IIH's existing colour tokens. */
+.business-directory{border-top:1px solid var(--line)}
+.business-directory-row{display:grid;grid-template-columns:1fr 1.1fr 32px;align-items:center;gap:42px;padding:32px 0;border-bottom:1px solid var(--line)}
+.business-directory-row h3{font-family:var(--display);font-weight:400;font-size:2rem;line-height:1.16;transition:color .18s ease}
+.business-directory-row p{font-size:.84rem;line-height:1.85;margin:0;max-width:560px}
+.business-directory-row>span{font-size:1.45rem;justify-self:end;color:var(--gold)}
+.business-directory-row:hover h3,.business-directory-row:focus-visible h3{color:var(--gold-light)}
+.business-tagline{font-size:.8rem!important;line-height:1.9;letter-spacing:.015em;color:var(--gold-light)!important}
+.business-editorial{display:grid;grid-template-columns:.9fr 1.1fr;gap:95px}
+.business-editorial h2{font-size:clamp(2.15rem,3.3vw,3.4rem);line-height:1.15;max-width:530px}
+.business-editorial .eyebrow{font-size:.62rem;letter-spacing:.12em;margin-bottom:20px}
+.business-reading{min-width:0;max-width:700px}
+.business-reading p{font-size:.88rem;line-height:1.95}
+.business-reading p:last-child{margin-bottom:0}
+.business-reading .business-lead{font-family:var(--display);font-size:1.65rem;line-height:1.45;color:var(--white);margin-bottom:25px}
+.business-reading .button-row{gap:15px 30px}
+.business-introduction{padding-bottom:65px}
+.city-photo{width:min(1280px,calc(100% - 112px));margin:0 auto}
+.city-photo img{width:100%;height:auto;max-height:610px;object-fit:contain;object-position:center;background:var(--black)}
+.city-photo figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 35px;font-size:.62rem;line-height:1.8;color:var(--muted);padding-top:12px}
+.city-photo-credit{max-width:720px}
+.city-photo figcaption a{text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.city-photo figcaption a:hover{color:var(--gold-light);text-decoration-color:var(--gold)}
+.hub-city-photo img{aspect-ratio:1800/1013;max-height:none}
+.hub-outlook>.wrap{border-top:1px solid var(--line);padding-top:45px}
+.business-disclosure{margin-top:28px;border-block:1px solid var(--line)}
+.business-disclosure summary{display:flex;justify-content:space-between;align-items:center;gap:22px;list-style:none;cursor:pointer;min-height:64px;padding:16px 0;color:var(--gold-light);font-size:.83rem}
+.business-disclosure summary::-webkit-details-marker{display:none}
+.business-disclosure summary>span{font-size:1.5rem;font-weight:400;transition:transform .2s ease}
+.business-disclosure[open] summary>span{transform:rotate(45deg)}
+.business-disclosure>div{padding:2px 0 23px}
+.business-disclosure>div>p{font-size:.82rem}
+.business-themes{display:flex;flex-wrap:wrap;list-style:none;gap:9px 24px;padding:0;margin:28px 0 0}
+.business-themes li{font-size:.69rem;padding:5px 0;border-bottom:1px solid var(--line);color:var(--gold-light)}
+.ai-twin-section{padding-top:35px}
+.ai-twin-section>.wrap{border-block:1px solid var(--line);padding-block:45px}
+.fund-profiles{padding-top:55px}
+.fund-section-heading{margin-bottom:38px}
+.fund-section-heading>h2{font-size:2.3rem}
+.fund-profile{display:grid;grid-template-columns:.8fr 1.2fr;gap:95px;padding:48px 0 58px;border-top:1px solid var(--line);scroll-margin-top:115px}
+.fund-profile header h2{font-size:clamp(2.1rem,3.2vw,3.2rem);line-height:1.15;margin-bottom:23px}
+.fund-profile .fund-profile-tagline{font-size:.72rem;line-height:1.9;color:var(--gold-light);max-width:370px}
+.fund-profile .fund-stage{font-size:.66rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-top:27px}
+.fund-profile-body{min-width:0;max-width:720px}
+.fund-profile-body>p{font-size:.87rem;line-height:1.95}
+.fund-pillars{margin:30px 0 34px}
+.fund-pillars>div{display:grid;grid-template-columns:.7fr 1.3fr;gap:25px;border-top:1px solid var(--line);padding:22px 0}
+.fund-pillars>div:last-child{border-bottom:1px solid var(--line)}
+.fund-pillars dt{font-family:var(--display);font-size:1.3rem;line-height:1.3;color:var(--white)}
+.fund-pillars dd{font-size:.81rem;line-height:1.85;color:var(--muted);margin:0}
+.fund-profile-body>.text-link{margin-top:10px}
+.spv-structure-figure{margin:36px 0 0;padding-top:20px}
+.spv-capital-label{width:max-content;max-width:100%;margin:0 auto;text-align:center;font-size:.72rem;color:var(--gold-light);padding:12px 20px;border-bottom:1px solid var(--gold)}
+.spv-structure-rule{width:1px;height:32px;background:var(--line);margin:auto}
+.spv-structure-branches{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;gap:28px;padding:0;margin:0}
+.spv-structure-branches:before{content:'';position:absolute;top:0;left:16.67%;right:16.67%;height:1px;background:var(--line)}
+.spv-structure-branches li{position:relative;text-align:center;padding-top:29px}
+.spv-structure-branches li:before{content:'';position:absolute;width:1px;height:18px;background:var(--line);top:0;left:50%}
+.spv-structure-branches strong{font-family:var(--display);font-size:1.55rem;font-weight:400;line-height:1.3;display:block;margin-bottom:8px}
+.spv-structure-branches span{font-size:.66rem;color:var(--muted)}
+.spv-structure-figure figcaption{font-size:.66rem;line-height:1.8;color:var(--muted);max-width:530px;text-align:center;margin:27px auto 0}
+.business-fund-connections{padding-top:30px}
+@media(max-width:1190px){.city-photo{width:calc(100% - 64px)}.business-editorial,.fund-profile{gap:60px}.business-directory-row{gap:30px}.business-directory-row h3{font-size:1.85rem}}
+@media(max-width:999px){.business-editorial{gap:42px;grid-template-columns:1fr 1.15fr}.business-editorial h2{font-size:2.5rem}.business-reading p{font-size:.83rem}.business-directory-row{grid-template-columns:1fr 1.1fr 25px;gap:22px}.business-directory-row h3{font-size:1.7rem}.business-directory-row p{font-size:.79rem}.fund-profile{gap:45px}.fund-pillars>div{grid-template-columns:1fr;gap:12px}.fund-profile-body>p{font-size:.84rem}.city-photo figcaption{font-size:.6rem}}
+@media(max-width:720px){.business-editorial,.fund-profile{grid-template-columns:1fr;gap:27px}.business-editorial h2{font-size:2.35rem}.business-editorial .eyebrow{margin-bottom:17px}.business-introduction{padding-bottom:36px}.business-reading p{font-size:.84rem}.business-reading .business-lead{font-size:1.5rem}.business-directory-row{grid-template-columns:1fr 24px;gap:12px 20px;padding-block:25px}.business-directory-row h3{font-size:1.8rem}.business-directory-row p{grid-column:1;font-size:.8rem}.business-directory-row>span{grid-column:2;grid-row:1;font-size:1.35rem}.city-photo{width:calc(100% - 40px)}.city-photo figcaption{display:block;font-size:.58rem;line-height:1.85}.city-photo figcaption>span{display:block}.city-photo-credit{margin-top:5px}.city-photo img{max-height:none}.hub-outlook>.wrap{padding-top:30px}.business-tagline{font-size:.72rem!important}.business-disclosure summary{min-height:60px;font-size:.82rem}.business-themes{margin-top:24px;gap:8px 20px}.ai-twin-section{padding-top:20px}.ai-twin-section>.wrap{padding-block:30px}.fund-profiles{padding-top:35px}.fund-section-heading{margin-bottom:27px}.fund-section-heading>h2{font-size:2.1rem}.fund-profile{padding-block:32px 40px}.fund-profile header h2{font-size:2.3rem;margin-bottom:17px}.fund-profile .fund-profile-tagline{font-size:.7rem;max-width:500px}.fund-profile .fund-stage{margin-top:18px}.fund-profile-body>p{font-size:.83rem}.fund-pillars{margin-block:25px}.fund-pillars>div{gap:12px;padding-block:20px}.fund-pillars dt{font-size:1.4rem}.fund-pillars dd{font-size:.8rem}.spv-structure-branches{gap:12px}.spv-structure-branches strong{font-size:1.25rem}.spv-structure-branches span{font-size:.59rem}.spv-structure-figure figcaption{font-size:.64rem}.business-fund-connections{padding-top:20px}}
+@media(prefers-reduced-motion:reduce){.business-directory-row h3,.business-disclosure summary>span{transition:none}}

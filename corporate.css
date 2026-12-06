@@ -1,0 +1,154 @@
+/* Company-wide typography and controls use IIH's original wordmark palette and local type. */
+:root {
+  --display:var(--font);
+  --banner-fade:linear-gradient(90deg,transparent,rgba(0,0,0,.06) 10%,rgba(0,0,0,.45) 29%,rgba(0,0,0,.92) 50%,#000 64%);
+  --banner-fade-mobile:linear-gradient(180deg,transparent,rgba(0,0,0,.19) 10%,rgba(0,0,0,.87) 32%,#000 45%);
+}
+body { font-family:var(--font) }
+main h1,main h2,main h3 { font-family:var(--font); font-weight:600; font-style:normal }
+main h1 {letter-spacing:-.045em}
+main h2 {font-size:clamp(1.75rem,2.7vw,2.7rem);line-height:1.15;letter-spacing:-.035em}
+main h3 {letter-spacing:-.025em}
+main .section {padding-block:clamp(2.8rem,5vw,4.5rem)}
+.site-header {border-bottom-color:rgba(255,255,255,.15)}
+.site-header .primary-navigation .contact-link {border:1px solid var(--gold);border-radius:.45rem;padding:.45rem .9rem;color:var(--white)}
+.site-header .primary-navigation .contact-link:hover,.site-header .primary-navigation .contact-link:focus-visible {color:var(--black)!important;background:var(--gold)}
+@media(min-width:1250px){.site-header .primary-navigation a {font-size:.85rem}}
+@media(min-width:1000px){.header-inner {height:76px}.site-header .primary-navigation {gap:clamp(.6rem,1.2vw,1.4rem)}}
+@media(max-width:999px){.site-header .primary-navigation .contact-link {align-self:start;margin-block:.75rem}}
+main .button,main .button-primary,main .button-outline {border-radius:.45rem;min-height:44px}
+main .text-link {font-weight:600}
+main .page-hero>.wrap {display:block;border-bottom:0}
+main .page-hero>.wrap::after {display:none}
+main .page-hero {padding:clamp(2.25rem,4.7vw,4.5rem) 0 clamp(1rem,2vw,2rem)}
+main .page-hero>.wrap>.eyebrow {color:var(--muted);font-size:.875rem;margin-bottom:.7rem}
+main .page-hero h1 {font-size:clamp(2.1rem,4.35vw,4rem);line-height:1.08;max-width:28ch;font-weight:600}
+main .page-hero .intro {max-width:65ch;margin-top:1.25rem}
+main .page-hero .page-subnav {display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.2rem}
+main .page-subnav a {background:rgba(0,0,0,.035);border:1px solid var(--line);border-radius:.45rem;min-height:40px;padding:.45rem .8rem;text-decoration:none}
+main .page-subnav a:hover {background:rgba(201,168,76,.13);border-color:var(--gold)}
+main .statement {font-size:clamp(1.4rem,2.55vw,2.25rem);max-width:48ch}
+main .section-top {margin-bottom:1.65rem}
+main .contact-block a {font:600 clamp(1.3rem,2.8vw,2.3rem)/1.25 var(--font);letter-spacing:-.04em}
+main .section-top h2 span,.page-hero .intro {color:inherit}
+
+/* The photograph fades into the same black surface as the header and the headline. */
+.company-hero {position:relative;isolation:isolate;overflow:hidden;display:grid;align-items:center;min-height:clamp(24rem,34vw,34.5rem);background:var(--black);color:var(--white)}
+.company-hero-media {position:absolute;inset:0 0 0 auto;height:100%;aspect-ratio:1.72;max-width:88%;overflow:hidden;pointer-events:none;mask-image:var(--banner-fade)}
+.company-hero-photo,.company-hero-photo img,.waterfront-motion {display:block;width:100%;height:100%}
+.company-hero-photo img,.waterfront-motion {max-width:none;object-fit:cover;object-position:55% 55%}
+.waterfront-motion {position:absolute;inset:0;pointer-events:none}
+.company-hero .company-hero-inner {position:relative;z-index:1;padding-block:clamp(3.5rem,6vw,6rem)}
+.company-hero h1 {font-size:clamp(2.25rem,4vw,4.5rem);font-weight:600;letter-spacing:-.054em;line-height:1.08;color:var(--white);margin:0;text-wrap:initial}
+.business-shortcuts {padding-block:clamp(2.2rem,4vw,3.75rem)}
+.business-shortcuts h2 {margin:0 0 1.3rem}
+.business-options {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}
+.business-choice {display:flex;flex-direction:column;justify-content:flex-start;gap:.6rem;min-height:9rem;padding:clamp(1.15rem,2vw,1.85rem);text-decoration:none;color:var(--black);border:1px solid var(--line);border-radius:.7rem;background:var(--white);transition:border-color .16s,background-color .16s}
+.business-choice h3 {margin:0;font-size:clamp(1.14rem,1.6vw,1.56rem);line-height:1.2}
+.business-choice p {font-size:1rem;line-height:1.5;margin:0;max-width:36ch}
+.business-choice:is(:hover,:focus-visible) {border-color:var(--gold);background:rgba(201,168,76,.075)}
+.business-choice:is(:hover,:focus-visible) h3 {text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:.23em}
+
+/* The opening statement and the roots note share one reading grid. */
+.company-overview {border-top:1px solid var(--line);padding-block:clamp(2.6rem,4.8vw,4.75rem)}
+.company-summary {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,7vw,7rem);align-items:center}
+.company-summary h2 {max-width:21ch;margin:0;text-wrap:balance}
+.company-summary p {max-width:54ch;font-size:1.0625rem;line-height:1.65;margin:0}
+.investment-outlook .company-summary {align-items:start}
+.investment-outlook p + p {margin-top:1em}
+.roots-section {padding-bottom:clamp(2.5rem,4.3vw,4.5rem)}
+.roots-inner {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(2.5rem,7vw,7rem);align-items:baseline;border-top:1px solid var(--line);padding-top:clamp(1.5rem,2.8vw,2.75rem)}
+.roots-inner h2 {display:flex;align-items:center;gap:.8rem;font-size:clamp(1.2rem,1.55vw,1.55rem);margin:0;line-height:1.35}
+.roots-inner h2::before {content:"";width:2rem;height:2px;flex:none;background:var(--gold)}
+.roots-inner p {max-width:54ch;margin:0;font-size:1.0625rem;line-height:1.65}
+.page-home .business-shortcuts {border-top:1px solid var(--line);padding-bottom:clamp(3.5rem,6vw,6rem)}
+.site-footer .image-credit {font-size:.8125rem;color:var(--muted);max-width:60ch;margin:1.2rem 0 .7rem}
+.site-footer .image-credit summary {cursor:pointer;width:fit-content;padding:.3rem 0}
+.site-footer .image-credit p {margin:.5rem 0}
+.site-footer .image-credit a {text-decoration:underline;text-underline-offset:2px}
+@media(max-width:999px){
+ .company-hero-media {max-width:86%}
+ .business-options {gap:.6rem}
+ .company-summary,.roots-inner {gap:1.8rem}
+}
+@media(max-width:700px){
+ .company-hero {min-height:clamp(22rem,90vw,35rem);align-items:start}
+ .company-hero-media {inset:auto 0 0;height:80%;aspect-ratio:auto;max-width:none;mask-image:var(--banner-fade-mobile)}
+ .company-hero .company-hero-inner {padding-block:1.9rem 0}
+ .company-hero h1 {font-size:clamp(1.5rem,7.85vw,3.05rem);letter-spacing:-.048em;line-height:1.1}
+ .business-options,.company-summary,.roots-inner {grid-template-columns:1fr}
+ .business-choice {min-height:0;padding:1.12rem 1.25rem;gap:.35rem}
+ .company-summary,.roots-inner {gap:1rem}
+ .business-shortcuts {padding-block:2rem}
+ main .page-hero h1 {font-size:clamp(2rem,7.75vw,3rem)}
+}
+@media(max-width:380px){
+ .business-choice {padding:.95rem}
+}
+@media(prefers-reduced-motion:reduce){.business-choice {transition:none}}
+
+.interior-banner {
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  align-items:center;
+  min-height:clamp(23rem,31vw,32rem);
+  overflow:hidden;
+  color:var(--white);
+  background:var(--black);
+}
+.banner-photo {
+  position:absolute;
+  inset:0 0 0 auto;
+  display:block;
+  height:100%;
+  aspect-ratio:1.72;
+  max-width:69%;
+  mask-image:var(--banner-fade);
+}
+.banner-photo img {display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.banner-inner {position:relative;padding-block:clamp(3.25rem,5.5vw,5.75rem)}
+.banner-copy {width:49%;max-width:38rem}
+.interior-banner h1 {
+  margin:0;
+  color:var(--white);
+  font:600 clamp(2.55rem,4.1vw,4.6rem)/1.04 var(--font);
+  letter-spacing:-.052em;
+  text-wrap:balance;
+}
+.banner-intro {max-width:47ch;margin-top:1.25rem}
+.banner-intro p {
+  margin:0;
+  font:400 clamp(1rem,1.18vw,1.2rem)/1.65 var(--font);
+  color:var(--white);
+}
+.banner-section {display:block;margin:0 0 .85rem;font-size:.875rem;font-weight:600;color:var(--gold-light)}
+.banner-links {border-bottom:1px solid var(--line);background:var(--white)}
+.banner-links > .wrap {display:flex;flex-wrap:wrap;gap:.1rem clamp(1.25rem,2.7vw,3rem);padding-block:.5rem}
+.banner-links a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:var(--black);
+  font:600 .9rem/1.4 var(--font);
+  text-decoration:underline;
+  text-decoration-color:var(--gold);
+  text-decoration-thickness:1px;
+  text-underline-offset:.35em;
+}
+.banner-links a:is(:hover,:focus-visible) {text-decoration-color:currentColor;text-decoration-thickness:2px}
+.banner-links a:focus-visible {outline:2px solid var(--black);outline-offset:3px}
+@media(max-width:700px) {
+  .interior-banner {display:flex;flex-direction:column;min-height:0;align-items:stretch}
+  .banner-inner {order:-1;padding-block:clamp(2rem,7vw,3rem) .5rem}
+  .banner-copy {width:100%;max-width:35rem}
+  .interior-banner h1 {font-size:clamp(2.25rem,8vw,3.55rem)}
+  .banner-intro {max-width:44ch;margin-top:.8rem}
+  .banner-intro p {font-size:1rem;line-height:1.55}
+  .banner-photo {position:static;width:100%;max-width:none;height:clamp(11.5rem,50vw,18rem);aspect-ratio:auto;mask-image:var(--banner-fade-mobile)}
+  .page-ai-lab .banner-photo {height:clamp(13.25rem,62vw,22rem)}
+  .page-ai-lab .banner-photo img {object-position:center 15%}
+  .banner-links > .wrap {gap:.1rem 1.4rem;padding-block:.35rem}
+  .page-news .section-top {display:block}
+  .page-news .section-top h2 {font-size:clamp(1.75rem,7vw,2.7rem);overflow-wrap:anywhere}
+}

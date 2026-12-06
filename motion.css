@@ -1,0 +1,46 @@
+/* All colours come from the existing IIH tokens. No content depends on motion. */
+.site-header { transition: box-shadow 260ms ease; }
+.site-header.has-elevation { box-shadow: 0 9px 24px rgba(0,0,0,.3); }
+.primary-navigation a:focus-visible::after { transform: scaleX(1); }
+.button:focus-visible span[aria-hidden] { transform: translate(3px,-3px); }
+.button span[aria-hidden] { transition: transform 240ms cubic-bezier(.22,1,.36,1); }
+.button:hover span[aria-hidden] { transform: translate(3px,-3px); }
+.text-link:focus-visible span[aria-hidden] { transform: translate(3px,-3px); }
+.destination a:focus-visible .arrow { transform: rotate(45deg); }
+.destination a:focus-visible h3 { color: var(--gold-light); }
+.destination-investments a:focus-visible img { transform: scale(1.04); }
+.portfolio-card:focus-within > img { transform: scale(1.025); }
+.person-bio summary { transition: color 180ms ease; }
+.person-bio summary:hover,
+.person-bio summary:focus-visible { color: var(--gold-light); }
+.person-bio[open] > p { animation: profile-open 280ms cubic-bezier(.22,1,.36,1); }
+.page-subnav a { transition: color 180ms ease, opacity 180ms ease; }
+.page-subnav a:focus-visible { color: var(--white); }
+.footer-nav a,
+.footer-contact a { transition: color 180ms ease; }
+.footer-nav a:focus-visible,
+.footer-contact a:focus-visible { color: var(--gold-light); }
+
+@keyframes profile-open {
+  from { opacity: .35; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Page navigation is immediate; motion is reserved for interactive controls. */
+@media (max-width: 999px) and (prefers-reduced-motion: no-preference) {
+  .primary-navigation.is-open { animation: menu-open 240ms cubic-bezier(.22,1,.36,1); }
+  @keyframes menu-open {
+    from { opacity: .2; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-header, .button span[aria-hidden], .person-bio summary,
+  .page-subnav a, .footer-nav a, .footer-contact a { transition: none; }
+  .person-bio[open] > p, .primary-navigation.is-open { animation: none; }
+  .button:hover span[aria-hidden], .button:focus-visible span[aria-hidden],
+  .text-link:focus-visible span[aria-hidden], .destination a:focus-visible .arrow,
+  .destination-investments a:focus-visible img, .portfolio-card:focus-within > img { transform: none; }
+  ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+}

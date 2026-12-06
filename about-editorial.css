@@ -1,0 +1,282 @@
+/* Company reading spreads and team directory. */
+.company-spread,.company-work,.company-philosophy {
+  display:grid;
+  grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr);
+  gap:clamp(2rem,6vw,6.5rem);
+  align-items:start;
+}
+.company-overview-reading,.company-architecture,.company-work,.company-philosophy {
+  padding-block:clamp(3rem,5.6vw,5.75rem);
+}
+.company-overview-reading {border-top:1px solid var(--line)}
+.company-architecture {background:color-mix(in srgb,var(--gold) 7%,var(--white))}
+.company-overview-heading h2 {
+  margin:0 0 1rem;
+  font:600 1rem/1.5 var(--font);
+  letter-spacing:0;
+}
+.company-overview-heading .company-thesis {
+  max-width:18ch;
+  margin:0;
+  color:var(--black);
+  font:600 clamp(1.65rem,2.7vw,2.75rem)/1.13 var(--font);
+  letter-spacing:-.045em;
+  text-wrap:balance;
+}
+.company-architecture h2,.company-work h2,.company-philosophy h2 {margin:0;max-width:20ch;text-wrap:balance}
+.company-topic-body,.company-method-reading {max-width:63ch}
+.company-topic-body p,.company-work p,.company-philosophy p {
+  margin:0;
+  color:var(--panel);
+  font:400 1rem/1.72 var(--font);
+}
+.company-topic-body p + p,.company-method-reading p + p {margin-top:1rem}
+.company-architecture .company-spread {grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
+.company-architecture h2 {margin-bottom:1.15rem}
+.company-architecture .company-verticals {max-width:54ch;margin:0;color:var(--panel);font:400 1rem/1.72 var(--font)}
+.company-branches {display:grid;position:relative;gap:.15rem;margin:1rem 0 1.2rem;padding-inline-start:2rem}
+.company-branches::before {content:'';position:absolute;inset:.1rem auto 1.5rem .4rem;border-inline-start:2px solid var(--gold)}
+.company-branches a {position:relative;justify-self:start;padding-block:.55rem;font-size:1.1rem}
+.company-branches a::before {content:'';position:absolute;inset:50% auto auto -1.6rem;width:1.05rem;border-top:2px solid var(--gold)}
+.branch-punctuation {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.company-verticals a {
+  color:var(--black);
+  font-weight:600;
+  text-decoration:underline;
+  text-decoration-color:var(--gold);
+  text-underline-offset:.2em;
+}
+.company-verticals a:hover {text-decoration-color:currentColor}
+.company-work,.company-philosophy {
+  grid-template-rows:auto auto;
+  row-gap:1rem;
+  align-items:start;
+}
+.company-work-intro,.company-principles-intro {grid-column:1;grid-row:1 / 3;max-width:43ch}
+.company-work-intro h2,.company-principles-intro h2 {margin-bottom:1.45rem}
+.company-work-intro h3,.company-activities > h3,.company-principles-intro h3,.company-method-reading :is(h3,h4) {
+  margin:0 0 .72rem;
+  font:600 clamp(1.06rem,1.45vw,1.27rem)/1.4 var(--font);
+  letter-spacing:-.016em;
+}
+.company-work-intro h3,.company-principles-intro h3 {max-width:30ch}
+.company-principles-intro p+p {margin-top:.8rem}
+.company-activities,.company-work>.company-method,.company-philosophy>.principles,.company-philosophy>.company-method {grid-column:2;min-width:0}
+.company-activities .business-definitions {margin:0}
+.company-activities .business-definitions > div {
+  display:block;
+  padding:1.2rem 0;
+  border-top:1px solid var(--line);
+  border-bottom:0;
+}
+.company-activities .business-definitions dt,.company-philosophy .principle h3 {font:600 1.08rem/1.4 var(--font);letter-spacing:-.015em}
+.company-activities .business-definitions dd {max-width:60ch;margin:.45rem 0 0}
+.company-activities .business-definitions dd a {display:inline-block;margin:.25rem 0 0;padding:.25rem 0}
+.company-philosophy .principles {display:block;margin:0}
+.company-philosophy .principle {padding:1.2rem 0;border-top:1px solid var(--line)}
+.company-philosophy .principle h3 {margin:0 0 .5rem}
+.company-philosophy .principle p {max-width:60ch}
+.company-method {border-block:1px solid var(--line);margin:0}
+.company-method>summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  padding:1rem .1rem;
+  cursor:pointer;
+  list-style:none;
+  color:var(--black);
+  font:600 1rem/1.5 var(--font);
+}
+.company-method>summary::-webkit-details-marker {display:none}
+.company-method>summary::after {
+  content:'';
+  width:.48rem;
+  height:.48rem;
+  margin-inline-end:.4rem;
+  flex:none;
+  border:solid currentColor;
+  border-width:0 1.5px 1.5px 0;
+  transform:translateY(-.13rem) rotate(45deg);
+}
+.company-method[open]>summary::after {transform:translateY(.13rem) rotate(225deg)}
+.company-method>summary:is(:hover,:focus-visible) {text-decoration:underline;text-underline-offset:.2em}
+.company-method-reading {padding:.5rem .1rem 1.65rem}
+.company-method-reading :is(p,dl)+h4 {margin-top:1.4rem}
+.company-contributions {margin:1.05rem 0 1.5rem;padding:0}
+.company-contributions>div {padding:.8rem 0;border-bottom:1px solid var(--line)}
+.company-contributions dt {font-weight:600}
+.company-contributions dd {margin:.3rem 0 0;color:var(--panel);line-height:1.65}
+.page-about main #team {border-block:1px solid var(--line);padding-block:clamp(3rem,5.3vw,5.4rem)}
+.page-about #platform-governance {padding-block:clamp(2.4rem,4.2vw,4rem);background:color-mix(in srgb,var(--black) 3%,var(--white))}
+.page-about #platform-governance .business-editorial {align-items:baseline;gap:clamp(2rem,6vw,6.5rem);grid-template-columns:minmax(0,.85fr) minmax(0,1.35fr)}
+.page-about #platform-governance .business-reading {max-width:63ch}
+@media (min-width:1000px) and (min-height:650px) {
+  .company-work-intro,.company-principles-intro {position:sticky;top:7.3rem}
+}
+@media (max-width:900px) {
+  .company-work,.company-philosophy {grid-template-columns:minmax(0,1fr);row-gap:1.65rem}
+  .company-work-intro,.company-principles-intro,.company-activities,.company-work>.company-method,.company-philosophy>.principles,.company-philosophy>.company-method {grid-column:1;grid-row:auto}
+  .company-work-intro,.company-principles-intro {max-width:62ch}
+  .company-work-intro h2,.company-principles-intro h2 {margin-bottom:.8rem}
+}
+@media (max-width:700px) {
+  .company-spread,.company-architecture .company-spread,.page-about #platform-governance .business-editorial {grid-template-columns:minmax(0,1fr);gap:1.2rem}
+  .company-spread {gap:1rem}
+  .company-overview-heading h2 {margin-bottom:.6rem}
+}
+@media screen and (prefers-reduced-motion:no-preference) {
+  .about-entered {animation:about-reading-entry .5s cubic-bezier(.2,.75,.25,1)}
+  @keyframes about-reading-entry {
+    from {opacity:.72;transform:translateY(17px)}
+    to {opacity:1;transform:translateY(0)}
+  }
+}
+
+/* A directory entry uses a small portrait with its name and role alongside. */
+#team {
+  background: var(--white);
+  color: var(--black);
+}
+
+#team > .wrap > .split {
+  align-items: baseline;
+}
+
+#team .split p {
+  max-width: 58ch;
+  color: var(--panel);
+}
+
+#team .team-grid {
+  --team-rule: color-mix(in srgb, var(--black) 20%, var(--white));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem clamp(1.35rem, 2.6vw, 2.5rem);
+  margin-top: clamp(2.1rem, 4vw, 3.8rem);
+}
+
+#team .person {
+  display: grid;
+  grid-template-columns: minmax(0, .76fr) minmax(0, 1.24fr);
+  column-gap: clamp(.75rem, 1.35vw, 1.35rem);
+  align-content: start;
+  border: 0;
+  border-top: 0;
+  border-radius: 0;
+  padding: 0;
+  background: transparent;
+}
+
+#team .portrait-frame {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  align-self: start;
+  width: 100%;
+  max-width: 158px;
+  margin: 0;
+}
+
+#team .portrait-frame img {
+  filter: none;
+  transform: none;
+  object-position: center;
+}
+
+#team .person > h3 {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  min-height: 0;
+  margin: 0;
+  color: var(--black);
+  font: 600 clamp(1.06rem, 1.4vw, 1.35rem)/1.28 var(--font);
+  letter-spacing: -.025em;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+#team .person > .role {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  min-height: 0;
+  margin: .55rem 0 0;
+  font: 400 .875rem/1.45 var(--font);
+  color: var(--panel);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+#team .person-bio {
+  grid-column: 1 / -1;
+  min-width: 0;
+  border: 0;
+  margin-top: .45rem;
+}
+
+#team .person-bio summary {
+  width: fit-content;
+  max-width: 100%;
+  min-height: 44px;
+  gap: .65rem;
+  padding: .4rem .8rem;
+  border: 1px solid var(--team-rule);
+  border-radius: .4rem;
+  color: var(--black);
+}
+
+#team .profile-action {
+  font: 500 .875rem/1.35 var(--font);
+  text-decoration: none;
+}
+
+#team .person-bio summary:is(:hover,:focus-visible) .profile-action,
+#team .person-bio[open] .profile-action {
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+#team .person-bio summary:focus-visible {
+  outline: 2px solid var(--black);
+  outline-offset: 3px;
+}
+
+#team .person-bio .profile-icon {
+  color: var(--black);
+  font-size: 1.05rem;
+}
+
+#team .person-bio p {
+  font: 400 1rem/1.65 var(--font);
+  color: var(--panel);
+  padding: 0;
+  margin: .85rem 0 0;
+}
+
+#team .person-bio .profile-headline {
+  font-weight: 600;
+  font-size: .95rem;
+  line-height: 1.55;
+}
+
+.page-about main .platform-link > span:last-child,
+.page-about main .topic-disclosure .status-badge,
+.page-about main .governance-flow li span {
+  color: var(--panel);
+}
+
+@media (max-width: 999px) {
+  #team .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 600px) {
+  #team .team-grid {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 1.25rem;
+  }
+  #team .person {
+    grid-template-columns: minmax(0, .65fr) minmax(0, 1.35fr);
+    column-gap: 1.25rem;
+  }
+  #team .person > h3 { font-size: 1.18rem; }
+}

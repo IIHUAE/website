@@ -1,0 +1,63 @@
+/* Clear, consistent anchor positions below the sticky navigation. */
+/* A continuous dark canvas, using only the original IIH palette. */
+.light-section,.network-band{background:var(--surface);color:var(--white);border-block:1px solid var(--line)}
+.light-section p,.network-band p,.light-section .source-caption,.network-band .source-caption{color:var(--muted)}
+.light-section .eyebrow,.network-band .eyebrow,.light-section .gold,.light-section .status-badge,.light-section .topic-disclosure summary>span{color:var(--gold-light)}
+.light-section .text-link,.network-band .text-link{color:var(--gold);border-color:var(--gold)}
+.light-section .large-copy{color:var(--white)}
+.light-section :focus-visible{outline-color:var(--gold-light)}
+.section-kicker{border-color:var(--line)}.section-kicker>span:last-child{color:var(--muted)}
+.fund-comparison th,.fund-comparison td,.management-layers>div{border-color:var(--line)}
+.closing,.opportunity-cta{background:var(--surface-alt);color:var(--white);border-block:1px solid var(--line)}
+.closing p,.opportunity-cta p{color:var(--muted)}.closing .eyebrow{color:var(--gold)}
+.closing .button,.opportunity-cta .button{border-color:var(--gold)}
+.closing .button-primary,.opportunity-cta .button{background:var(--gold);color:var(--black)}
+.closing .button-outline{color:var(--gold)}.closing .button-outline:hover{background:var(--gold);color:var(--black)}
+.closing :focus-visible{outline-color:var(--gold-light)}
+.partner-mark{background:var(--surface-alt);border-color:var(--line)}
+.partner-mark>div{background:var(--white)}.partner-mark-dark>div{background:var(--black)}
+.partner-mark figcaption{border-color:var(--line);color:var(--muted)}
+/* Names and editorial hierarchy replace decorative section numbering. */
+.destination-top{justify-content:flex-end}.principle{padding-top:30px}
+.editorial-list article{grid-template-columns:1fr 1.5fr;gap:38px}
+.hydrogen-detail .editorial-list article{grid-template-columns:1fr 1.5fr;gap:38px}
+.hydrogen-detail .editorial-list article>div{grid-column:auto}
+.project-brief summary{grid-template-columns:1fr auto 35px}
+.project-brief-content{padding-left:0}.sector-chapter-heading{gap:0}
+.activity-tabs button{gap:18px}.activity-tabs button>span:last-child{margin-left:auto}
+/* Keep playback progress in sight, directly underneath its control. */
+.journey{scroll-margin-top:16px}.journey-toolbar{position:relative;min-height:86px;gap:24px}
+.journey-status{max-width:700px}.journey-toolbar .journey-timer{top:auto;bottom:0;height:3px;z-index:2}
+.journey.is-enhanced{position:relative}.journey .explorer-stage{position:static}
+.journey .step-node svg{width:22px;height:22px}
+.journey-index{display:grid;place-items:center;top:0;height:240px;line-height:1}
+.journey-index>span{width:68px;height:68px}.journey-index svg{width:100%;height:100%}
+.journey .process-step{border-top:0}.journey .explorer-controls{font-variant-numeric:normal}
+.nav-disclosure{transition:transform .2s}.nav-cluster.is-open .nav-disclosure{transform:rotate(180deg)}
+.nav-cluster.is-open .nav-submenu{animation:submenu-reveal .18s ease-out;transform-origin:top}
+.light-section .principle,.light-section .category{border-color:var(--line)}
+@keyframes submenu-reveal{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@media(max-width:999px){.journey-index{height:205px}.journey-index>span{width:58px;height:58px}.editorial-list article{grid-template-columns:1fr 1.2fr}}
+@media(max-width:720px){.journey-toolbar{padding:16px;min-height:90px;align-items:center}.journey-toolbar>.journey-status{font-size:.62rem;max-width:180px;line-height:1.5}.journey-timer{top:89px}.journey-index{height:160px}.journey-index>span{width:46px;height:46px}.journey-orbit{margin-top:15px}.journey.is-enhanced .process-step{min-height:260px}.editorial-list article,.hydrogen-detail .editorial-list article{grid-template-columns:1fr;gap:15px}.editorial-list article>div{grid-column:auto}.project-brief summary{grid-template-columns:1fr 25px}.project-brief summary>.status-badge{grid-column:1}.project-brief summary>.expand-mark{grid-column:2}.project-brief-content{padding-left:0}.partner-mark>div{height:120px}}
+@media(prefers-reduced-motion:reduce){.nav-disclosure{transition:none}.nav-cluster.is-open .nav-submenu{animation:none}}
+@media(max-width:720px){.journey .journey-orbit{display:none}.journey.is-enhanced .process-step{min-height:245px}}
+.section[id]{scroll-margin-top:0}.leadership-group,.project-brief,.sector-chapter{scroll-margin-top:16px}
+.leadership-nav{display:flex;flex-wrap:wrap;gap:8px 22px;padding:20px 0;margin-top:30px;border-bottom:1px solid var(--line)}
+.leadership-nav a{display:flex;align-items:center;min-height:44px;font-size:.72rem;color:var(--gold);border-bottom:1px solid transparent}
+.leadership-nav a:hover{border-bottom-color:var(--gold)}
+.board-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px}.board-grid.has-reserved-slots{grid-template-columns:repeat(5,minmax(0,1fr))}
+.board-grid .person h4{font-size:1.1rem}.board-grid .person .role{font-size:.72rem}
+.board-grid .person-bio p{font-size:.8rem}
+.portrait-placeholder{width:100%;aspect-ratio:1/1.1;background:var(--surface-alt);border:1px dashed var(--line);margin-bottom:22px;position:relative}
+.portrait-placeholder:after{content:'';position:absolute;inset:22px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.person-placeholder h4{color:var(--muted);font-weight:400}.person-placeholder .role{color:var(--muted)}
+.person-bio summary{min-height:48px}.person-bio summary .profile-action{font-size:.8rem;transform:none}
+.person-bio .person-affiliation{padding-top:16px;border-top:1px solid var(--line);font-size:.75rem;color:var(--gold-light)}
+.primary-navigation .nav-cluster:has(.nav-submenu [aria-current=page])>a{color:var(--gold)}
+.primary-navigation .nav-cluster:has(.nav-submenu [aria-current=page])>a:after{transform:scaleX(1)}
+@media(max-width:1190px){.board-grid,.board-grid.has-reserved-slots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:999px){.board-grid,.board-grid.has-reserved-slots{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.people-grid,.board-grid,.board-grid.has-reserved-slots{grid-template-columns:1fr;gap:38px}.person img,.portrait-placeholder{aspect-ratio:1/1.05}.person h4,.board-grid .person h4{font-size:1.3rem}.person .role,.board-grid .person .role{font-size:.8rem;min-height:0}.person-bio p,.board-grid .person-bio p{font-size:.9rem}.person-placeholder .portrait-placeholder{aspect-ratio:1.55}.leadership-nav{gap:4px 17px}.leadership-nav a{font-size:.7rem}.person-bio summary{font-size:.85rem}}
+
+/* Preserve the supplied portrait and keep its full head visible in the card. */
+@media(min-width:601px){.board-grid .person h4{min-height:2.4em}}
